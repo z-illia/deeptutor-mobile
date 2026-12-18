@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install project dependencies
+        run: npm ci
+
       - name: Build and download the APK
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
